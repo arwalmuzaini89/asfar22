@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- لون بنفسجي فاتح جداً مع شفافية بسيطة -->
+    <solid android:color="#E6F3E5F5" />
+    <corners android:radius="20dp" />
+    <!-- لا يوجد stroke (حدود) لجعل الشكل ناعم وشفاف -->
+</shape>
